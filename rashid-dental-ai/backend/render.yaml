@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: rashid-dental-ai-backend
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_CHAT_MODEL
+        value: gemini-1.5-flash
+      - key: GEMINI_EMBEDDING_MODEL
+        value: models/text-embedding-004
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: KB_DIR
+        value: knowledge_base
+      - key: INDEX_DIR
+        value: index_store
+      - key: SESSION_HISTORY_LIMIT
+        value: "12"

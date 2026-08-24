@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rashid Dental Clinic</title>
+<link rel="stylesheet" href="widget.css" />
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f4f7fb; color: #16324a; }
+  header { background: #2e5570; color: rgb(138, 138, 138); padding: 24px; text-align: center; }
+  main { max-width: 800px; margin: 40px auto; padding: 0 16px; }
+  .card { background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); margin-bottom: 20px; }
+  h2 { color: #243845; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Rashid Dental Clinic</h1>
+    <p>Demo website — this page is only here to show the chatbot embedded like a real site.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Welcome</h2>
+      <p>This is a placeholder website used to demonstrate the Rashid Dental Clinic
+      AI assistant widget (bottom-right corner). All clinic details shown by the
+      chatbot are demo data until verified by clinic staff.</p>
+    </div>
+  </main>
+
+  <!-- ===== Chatbot widget embed (copy this block into any page) ===== -->
+  <div id="rdc-chat-root"></div>
+  <script>
+    window.RDC_CHAT_CONFIG = {
+      // Change this to your deployed backend URL, e.g. https://rashid-dental-ai-backend.onrender.com
+      backendUrl: "http://localhost:8000"
+    };
+  </script>
+  <script src="widget.js"></script>
+  <!-- ================================================================ -->
+</body>
+</html>

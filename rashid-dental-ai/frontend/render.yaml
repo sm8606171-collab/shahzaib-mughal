@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: rashid-dental-ai-frontend
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
+    envVars: []
